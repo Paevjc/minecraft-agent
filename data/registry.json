@@ -1,0 +1,327 @@
+{
+    "apple": {
+        "display_name": "Apple",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "food"
+        ]
+    },
+    "birch_log": {
+        "display_name": "Birch Log",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "fuel",
+            "wood"
+        ]
+    },
+    "birch_planks": {
+        "display_name": "Birch Planks",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building",
+            "fuel",
+            "wood"
+        ]
+    },
+    "bread": {
+        "display_name": "Bread",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "food"
+        ]
+    },
+    "charcoal": {
+        "display_name": "Charcoal",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "fuel"
+        ]
+    },
+    "chest": {
+        "display_name": "Chest",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "functional",
+            "storage"
+        ]
+    },
+    "coal": {
+        "display_name": "Coal",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "fuel"
+        ]
+    },
+    "coal_ore": {
+        "display_name": "Coal Ore",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "ore"
+        ]
+    },
+    "cobblestone": {
+        "display_name": "Cobblestone",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building",
+            "smeltable"
+        ]
+    },
+    "cooked_beef": {
+        "display_name": "Steak",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "food"
+        ]
+    },
+    "crafting_table": {
+        "display_name": "Crafting Table",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "crafting",
+            "functional"
+        ]
+    },
+    "dirt": {
+        "display_name": "Dirt",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building"
+        ]
+    },
+    "furnace": {
+        "display_name": "Furnace",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "functional",
+            "smelting"
+        ]
+    },
+    "glass": {
+        "display_name": "Glass",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building"
+        ]
+    },
+    "gravel": {
+        "display_name": "Gravel",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building"
+        ]
+    },
+    "iron_ore": {
+        "display_name": "Iron Ore",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "ore"
+        ]
+    },
+    "iron_pickaxe": {
+        "display_name": "Iron Pickaxe",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "mining",
+            "tool"
+        ]
+    },
+    "oak_log": {
+        "display_name": "Oak Log",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building",
+            "fuel",
+            "wood"
+        ]
+    },
+    "oak_planks": {
+        "display_name": "Oak Planks",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building",
+            "fuel",
+            "wood"
+        ]
+    },
+    "raw_iron": {
+        "display_name": "Raw Iron",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "smeltable"
+        ]
+    },
+    "sand": {
+        "display_name": "Sand",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building",
+            "smeltable"
+        ]
+    },
+    "spruce_log": {
+        "display_name": "Spruce Log",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "fuel",
+            "wood"
+        ]
+    },
+    "spruce_planks": {
+        "display_name": "Spruce Planks",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building",
+            "fuel",
+            "wood"
+        ]
+    },
+    "stick": {
+        "display_name": "Stick",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "fuel"
+        ]
+    },
+    "stone": {
+        "display_name": "Stone",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "building"
+        ]
+    },
+    "stone_axe": {
+        "display_name": "Stone Axe",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "tool"
+        ]
+    },
+    "stone_pickaxe": {
+        "display_name": "Stone Pickaxe",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "mining",
+            "tool"
+        ]
+    },
+    "stone_shovel": {
+        "display_name": "Stone Shovel",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "tool"
+        ]
+    },
+    "stone_sword": {
+        "display_name": "Stone Sword",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "weapon"
+        ]
+    },
+    "torch": {
+        "display_name": "Torch",
+        "is_block": true,
+        "is_item": true,
+        "stack_size": 64,
+        "tags": [
+            "functional",
+            "light"
+        ]
+    },
+    "wooden_axe": {
+        "display_name": "Wooden Axe",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "tool"
+        ]
+    },
+    "wooden_pickaxe": {
+        "display_name": "Wooden Pickaxe",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "mining",
+            "tool"
+        ]
+    },
+    "wooden_shovel": {
+        "display_name": "Wooden Shovel",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "tool"
+        ]
+    },
+    "wooden_sword": {
+        "display_name": "Wooden Sword",
+        "is_block": false,
+        "is_item": true,
+        "stack_size": 1,
+        "tags": [
+            "weapon"
+        ]
+    }
+}
