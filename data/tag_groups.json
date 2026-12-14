@@ -1,0 +1,83 @@
+{
+    "building": [
+        "oak_log",
+        "oak_planks",
+        "birch_planks",
+        "spruce_planks",
+        "stone",
+        "cobblestone",
+        "dirt",
+        "sand",
+        "gravel",
+        "glass"
+    ],
+    "wood": [
+        "oak_log",
+        "oak_planks",
+        "birch_log",
+        "birch_planks",
+        "spruce_log",
+        "spruce_planks"
+    ],
+    "functional": [
+        "crafting_table",
+        "furnace",
+        "chest",
+        "torch"
+    ],
+    "crafting": [
+        "crafting_table"
+    ],
+    "smelting": [
+        "furnace"
+    ],
+    "storage": [
+        "chest"
+    ],
+    "light": [
+        "torch"
+    ],
+    "tool": [
+        "wooden_pickaxe",
+        "stone_pickaxe",
+        "iron_pickaxe",
+        "wooden_axe",
+        "stone_axe",
+        "wooden_shovel",
+        "stone_shovel"
+    ],
+    "weapon": [
+        "wooden_sword",
+        "stone_sword"
+    ],
+    "mining": [
+        "wooden_pickaxe",
+        "stone_pickaxe",
+        "iron_pickaxe"
+    ],
+    "ore": [
+        "coal_ore",
+        "iron_ore"
+    ],
+    "smeltable": [
+        "raw_iron",
+        "sand",
+        "cobblestone"
+    ],
+    "fuel": [
+        "oak_log",
+        "oak_planks",
+        "birch_log",
+        "birch_planks",
+        "spruce_log",
+        "spruce_planks",
+        "stick",
+        "coal",
+        "charcoal"
+    ],
+    "food": [
+        "apple",
+        "bread",
+        "cooked_beef"
+    ]
+}
