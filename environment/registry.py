@@ -16,8 +16,9 @@ def object_exists(object_id):
     return object_id in registry
 
 def is_placeable(object_id):
-    """Check if the object is placeable"""
+    """Check if the object is a block and placeable"""
     return registry.get(object_id, {}).get("is_block", False)
+
 
 def find_objects(tag):
     """Return the names of all objects with the given tag"""
